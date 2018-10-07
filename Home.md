@@ -1,1 +1,1 @@
-Welcome to the KellyCFavorites wiki!
+Store you personal favourite publications localy
