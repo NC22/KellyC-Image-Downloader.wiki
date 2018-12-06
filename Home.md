@@ -1,1 +1,1 @@
-Store you personal favourite publications localy
+Расширения для локального сохранения публикаций \ пакетного скачивания картинок
