@@ -6,7 +6,7 @@ This page informs of our policies regarding the collection, use, and disclosure 
 localStorage and "Browser API" are mechanisms to store small amount of data (localStorage - up to 4MB of data, "Browser API" - up to 256MB) on your device. 
 This data is not synchronized and not automatically copied anywhere else.
 
-<b> This extension collects the data below (hereinafter referred to as "user personal data"): </ b>
+<b> This extension collects the data below (hereinafter referred to as "user personal data"): </b>
 
 * information about bookmarked publications (hereinafter, "information about bookmarked publications" means lists of links to publications and comments, text of comments saved in bookmarks, links to images contained in bookmarked publications)
 
