@@ -10,8 +10,9 @@ This files is not synchronized and not automatically copied anywhere else.
 
 <b> This extension collects the data below (hereinafter referred to as "user personal data"): </ b>
 
-   * information about bookmarked publications (hereinafter, "information about bookmarked publications" means lists of links to publications and comments, text of comments saved in bookmarks, links to images contained in bookmarked publications)
-   * extension settings (hereinafter, the "extension settings" means the settings from the "Settings" section of extension, form with the parameters from the "Downloads" section and the "Upload to data profile" form on the user bookmarks page)
+* information about bookmarked publications (hereinafter, "information about bookmarked publications" means lists of links to publications and comments, text of comments saved in bookmarks, links to images contained in bookmarked publications)
+
+* extension settings (hereinafter, the "extension settings" means the settings from the "Settings" section of extension, form with the parameters from the "Downloads" section and the "Upload to data profile" form on the user bookmarks page)
 
 \- Described collected data is necessary for correct work of the "add to favorite" function.
 
