@@ -1,9 +1,7 @@
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use KellyC Favorites extension.
 
-## 1. How and why the extension collects, uses and shares user data
-            
-### 1.1 Method of saving data and general information
-       
+## 1. How and why the extension collects, uses and shares user data            
+### 1.1 Method of saving data and general information       
 \- For store data, the extension uses localStorage (used by default) and Web Storage API (Browser API, disabled and optional) depending on the settings of the extension.
 localStorage and Browser API are files with a small amount of data (localStorage - up to 4MB of data, Browser API - up to 256MB) that stored only on your device. 
 This files is not synchronized and not automatically copied anywhere else.
@@ -34,8 +32,7 @@ This files is not synchronized and not automatically copied anywhere else.
 
 * The extension saves the settings of the form "Upload to profile data" when changing the values ​​of form fields.
 
-* The extension saves the settings in the "Settings" section when clicking on the "Save" button of the settings form or when clicking on the "Create" button (in the "Profiles" settings section)</p>
-                        
+* The extension saves the settings in the "Settings" section when clicking on the "Save" button of the settings form or when clicking on the "Create" button (in the "Profiles" settings section)</p>                        
 ## 2. Providing personal data to third parties
 
 <p> The extension does not provide access to user personal data to third-party extensions and third parties. User personal data is stored locally on device and is not transmitted anywhere. </p>
