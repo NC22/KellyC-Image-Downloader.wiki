@@ -4,7 +4,7 @@ This page informs you of our policies regarding the collection, use, and disclos
             
 ### 1.1 Method of saving data and general information
        
-\ - For store data, the extension uses localStorage (used by default) and Web Storage API (Browser API, disabled and optional) depending on the settings of the extension.
+\- For store data, the extension uses localStorage (used by default) and Web Storage API (Browser API, disabled and optional) depending on the settings of the extension.
 localStorage and Browser API are files with a small amount of data (localStorage - up to 4MB of data, Browser API - up to 256MB) that stored only on your device. 
 This files is not synchronized and not automatically copied anywhere else.
 
@@ -13,15 +13,15 @@ This files is not synchronized and not automatically copied anywhere else.
    * information about bookmarked publications (hereinafter, "information about bookmarked publications" means lists of links to publications and comments, text of comments saved in bookmarks, links to images contained in bookmarked publications)
    * extension settings (hereinafter, the "extension settings" means the settings from the "Settings" section of extension, form with the parameters from the "Downloads" section and the "Upload to data profile" form on the user bookmarks page)
 
-\ - Described collected data is necessary for correct work of the "add to favorite" function.
+\- Described collected data is necessary for correct work of the "add to favorite" function.
 
-\ - The user can completely delete information about bookmarked publications, provided to the application or get a copy of this data through the extension control panel (Settings - Profiles).
+\- The user can completely delete information about bookmarked publications, provided to the application or get a copy of this data through the extension control panel (Settings - Profiles).
 
-\ - The user can completely remove all the settings and all the data on the selected publications provided to the extension through the removal of the extension.
+\- The user can completely remove all the settings and all the data on the selected publications provided to the extension through the removal of the extension.
                         
-\ - The extension does not collect user data automatically. User can controll which information and when the extension saves based on the list of actions described in paragraph <b> 1.2 </ b>.
+\- The extension does not collect user data automatically. User can controll which information and when the extension saves based on the list of actions described in paragraph <b> 1.2 </ b>.
 
-\ - The extension does not share user data with other extensions or any other services (see the <b> 2 </ b> section).
+\- The extension does not share user data with other extensions or any other services (see the <b> 2 </ b> section).
 
 ### 1.2 List of actions that activate the saving of personal user data
 
