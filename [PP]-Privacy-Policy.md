@@ -2,7 +2,7 @@ This page informs of our policies regarding the collection, use, and disclosure 
 
 ## 1. How and why the extension collects and uses data            
 ### 1.1 Method of saving data and general information       
-\- For store data, the extension uses localStorage (used by default) or Web Storage API (Browser API, disabled and optional) depending on the settings of the extension.
+\- For store data, the extension uses localStorage (used by default) or Web Storage API ("Browser API", disabled and optional) depending on the settings of the extension.
 localStorage and Browser API are files with a small amount of data (localStorage - up to 4MB of data, Browser API - up to 256MB) that stored only on your device. 
 This files is not synchronized and not automatically copied anywhere else.
 
