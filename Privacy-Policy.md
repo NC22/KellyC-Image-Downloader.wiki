@@ -20,9 +20,9 @@ This files is not synchronized and not automatically copied anywhere else.
 
 \- The user can completely remove all the settings and all the data on the selected publications provided to the extension through the removal of the extension.
                         
-\- The extension does not collect user data automatically. User can controll which information and when the extension saves based on the list of actions described in paragraph <b> 1.2 </b>.
+\- The extension does not collect user data automatically. User can controll which information and when the extension saves based on the list of actions described in paragraph <b>1.2</b>.
 
-\- The extension does not share user data with other extensions or any other services (see the <b> 2 </ b> section).
+\- The extension does not share user data with other extensions or any other services (see the <b>2</b> section).
 
 ### 1.2 List of actions that activate the saving of personal user data
 
@@ -34,8 +34,7 @@ This files is not synchronized and not automatically copied anywhere else.
 
 * The extension saves the settings of the form "Upload to profile data" when changing the values ​​of form fields.
 
-* The extension saves the settings in the "Settings" section when clicking on the "Save" button of the settings form or when clicking on the "Create" button (in the "Profiles" settings section)
-</p>
+* The extension saves the settings in the "Settings" section when clicking on the "Save" button of the settings form or when clicking on the "Create" button (in the "Profiles" settings section)</p>
                         
 ## 2. Providing personal data to third parties
 
