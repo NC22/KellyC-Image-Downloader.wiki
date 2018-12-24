@@ -27,7 +27,7 @@ This files is not synchronized and not automatically copied anywhere else.
 ### 1.2 List of actions that activate the saving of personal user data
 
 <p> The following actions activate saving data to LocalStorage or Browser API on your device:<br>
-    
+
 * Click on the "add to favorites" (in an alternate version - icon <img src="https://camo.githubusercontent.com/8f811eed4167d9a0387366da600acde0538dc33a/68747470733a2f2f636174666163652e72752f7573657266696c65732f6d656469612f75646174615f313534343536313632395f75697874786368752e706e67" width="16"> in the sidebar of publications).
 
 * The extension saves the settings of the "Downloads" section when changing the values ​​of the parameter settings fields of this section.
