@@ -12,7 +12,7 @@ This data is not synchronized and not automatically copied anywhere else.
 
 * information about bookmarked publications (hereinafter, "information about bookmarked publications" means lists of links to publications and comments, text of comments saved in bookmarks, links to images contained in bookmarked publications)
 
-* extension settings. Hereinafter, the "extension settings" means the settings from the "Settings" section of extension (display options, name of selected profile with bookmarked publications), form with the parameters from the "Downloads" (downloads directory, timeouts, file name template) section and the "Upload to data profile" (exclude \ include tag list, auto create categorys by name list) form on the user bookmarks page)
+* extension settings. Hereinafter, the "extension settings" means the settings from the "Settings" section of extension (display options, name of selected profile with bookmarked publications), form with the parameters from the "Downloads" (downloads directory, timeouts, file name template) section and the "Upload to data profile" (exclude \ include tag list, auto create categorys by name list) form on the user bookmarks page.
 
 \- Described collected data is necessary for correct work of the "add to favorite" function.
 
