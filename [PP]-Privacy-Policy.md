@@ -47,4 +47,4 @@ Alternatively, you can completely remove the extension through the browser exten
 
 ## 4. Ability to refuse to collect information
 
-<p> To be able to refuse to collect information, you must not perform actions that activate save to locacalStorage or Browser API of user presonal data (discrabed in paragraph <b>1.2</b>) </p>
+<p> To be able to refuse to collect information, you must not perform actions that activate save of user presonal data (discrabed in paragraph <b>1.2</b>) </p>
