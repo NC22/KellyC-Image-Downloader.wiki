@@ -19,6 +19,7 @@ This data is not synchronized and not automatically copied anywhere else.
 \- The user can completely delete information about bookmarked publications, provided to the application or get a copy of this data through the extension control panel (Settings - Profiles).
 
 \- The user can completely remove all the settings and all the data on the selected publications provided to the extension through the removal of the extension.
+
                         
 \- The extension does not collect user data automatically. User can controll which information and when the extension saves based on the list of actions described in paragraph <b>1.2</b>.
 
