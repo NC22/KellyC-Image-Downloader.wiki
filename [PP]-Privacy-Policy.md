@@ -24,7 +24,7 @@ This data is not synchronized and not automatically copied anywhere else.
 
 \- The extension does not share user data with other extensions or any other services (see the <b>2</b> section).
 
-### 1.2 List of actions that activate the saving of personal user data
+### 1.2 List of actions that activate the saving of user personal data
 
 <p> The following actions activate saving data to LocalStorage or Browser API on your device:<br>
 
