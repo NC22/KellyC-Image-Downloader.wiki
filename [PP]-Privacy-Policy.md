@@ -14,7 +14,7 @@ This data is not synchronized and not automatically copied anywhere else.
 
 * extension settings. Hereinafter, the "extension settings" means the settings from the "Settings" section of extension (display bookmarked images options, name of selected profile with bookmarked publications), form with the parameters from the "Downloads" (downloads directory, timeouts, file name template) section and the "Upload to data profile" (exclude \ include tag list, auto create categorys by tag name list) form on the user bookmarks page.
 
-\- Described collected data is necessary for correct work of the "add to favorite" function.
+\- Described collected data is necessary for correct work of the extension.
 
 \- The user can completely delete information about bookmarked publications, provided to the application or get a copy of this data through the extension control panel (Settings - Profiles).
 
