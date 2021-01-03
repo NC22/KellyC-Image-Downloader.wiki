@@ -38,6 +38,7 @@ This data is not synchronized and not automatically copied anywhere else.
 
 * The extension saves list of image links collect from current tab (by clicking "Images from Tab") or collect image links a certain period of time (start by clickng - "Record", stop by clicking "Stop record")
 </p>                        
+
 ## 2. Providing personal data to third parties
 
 <p> The extension does not provide access to user personal data to third-party extensions and third parties. User personal data is stored locally on user device and is not transmitted anywhere else. </p>
