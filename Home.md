@@ -41,11 +41,13 @@
 <b>RU</b>
 
 [AD] - Через "Загрузить доп. документы"
+
 `*` - Прослеживаются ограничения при большом кол-ве картинок. Нужно установить минимальные значения для [Настройки - Параметры запросов - "Интервал запросов в потоке" и "Кол-во потоков"]
 
 <b>EN</b>
 
 [AD] - Original images loads by "Load related links" button
+
 `*` - Site has limitations and you can be temporary blocked for fast requests [Reduse values in - Options - Main options - Requests settings - "Number of threads" and "Requests interval in thread"]
 
 
