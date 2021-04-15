@@ -1,12 +1,10 @@
 Расширение для скачивания картинок с любых сайтов. По умолчанию расширение собирает все изображения на сайте с возможностью их отсеять по определенным параметрам.
 
-Дополнительные фильтры поддерживаемые для перечисленных ниже сайтов, позволяют быстро сгрупировать и загрузить оригиналы картинок.
+Дополнительные фильтры поддерживаемые для перечисленных ниже сайтов, позволяют быстро сгруппировать и загрузить оригиналы картинок.
 Оригиналы картинок группируются в категорию "Original (HD)" или "Original Image (Doc)" (если оригиналы загружаются через функцию "Загрузить доп. материалы")
 
-Примеры \ тесты сбора данных на разных сайтах : <a href="https://www.youtube.com/watch?v=ImKbC_1Oz8c">Pinterest</a> | <a href="https://www.youtube.com/watch?v=XpXhwndWYyg">Вконтакте</a> | <a href="https://www.youtube.com/watch?v=x1-kqKMnMmA">Twitter</a> | <a href="https://youtu.be/1Nivs34BDbI">Pixiv</a> | <a href="https://youtu.be/12fUazz5fP4">E-Hentai</a>
-
 <table><tbody><tr>
-<td>Сайт</td><td>Download original image</td><td>Download preview</td></tr>
+<td>Site \ Video Example</td><td>Download original image</td><td>Download preview</td></tr>
 
 <tr><td>artstation.com</td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
@@ -14,13 +12,13 @@
 
 <tr><td>instagram.com</td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
-<tr><td>pixiv.net</td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
+<tr><td><a href="https://youtu.be/1Nivs34BDbI">pixiv.net</a></td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
-<tr><td>twitter.com</td><td class="profile-selector-original profile-selector-original-ok">[ОК]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=x1-kqKMnMmA">twitter.com</a></td><td class="profile-selector-original profile-selector-original-ok">[ОК]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
-<tr><td>vk.com</td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=XpXhwndWYyg">vk.com</a></td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
-<tr><td>pinterest.com,pinterest.ru</td><td class="profile-selector-original profile-selector-original-ok">[ОК] (требуется авторизация)</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ImKbC_1Oz8c">pinterest.com,pinterest.ru</a></td><td class="profile-selector-original profile-selector-original-ok">[ОК] (требуется авторизация)</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
 <tr><td>discord.com</td><td class="profile-selector-original profile-selector-original-ok">[ОК]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
@@ -34,7 +32,7 @@
 
 <tr><td>kemono.party</td><td class="profile-selector-original profile-selector-original-ok">[ОК]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
-<tr><td>e-hentai.org</td><td class="profile-selector-original profile-selector-original-ok">[AD] *</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
+<tr><td><a href="https://youtu.be/12fUazz5fP4">e-hentai.org</a></td><td class="profile-selector-original profile-selector-original-ok">[AD] *</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
 </tbody></table>
 
