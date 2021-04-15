@@ -6,7 +6,7 @@
 Примеры \ тесты сбора данных на разных сайтах : <a href="https://www.youtube.com/watch?v=ImKbC_1Oz8c">Pinterest</a> | <a href="https://www.youtube.com/watch?v=XpXhwndWYyg">Вконтакте</a> | <a href="https://www.youtube.com/watch?v=x1-kqKMnMmA">Twitter</a> | <a href="https://youtu.be/1Nivs34BDbI">Pixiv</a> | <a href="https://youtu.be/12fUazz5fP4">E-Hentai</a>
 
 <table><tbody><tr>
-<td>Сайт</td><td>Скачать оригинал</td><td>Скачать превью</td></tr>
+<td>Сайт</td><td>Download original image</td><td>Download preview</td></tr>
 
 <tr><td>artstation.com</td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
