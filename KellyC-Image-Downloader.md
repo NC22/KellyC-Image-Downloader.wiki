@@ -18,7 +18,7 @@
 
 <tr><td><a href="https://www.youtube.com/watch?v=XpXhwndWYyg">vk.com</a></td><td class="profile-selector-original profile-selector-original-ok">[AD]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
-<tr><td><a href="https://www.youtube.com/watch?v=ImKbC_1Oz8c">pinterest.com,pinterest.ru</a></td><td class="profile-selector-original profile-selector-original-ok">[ОК] (требуется авторизация)</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=ImKbC_1Oz8c">pinterest.com,pinterest.ru</a></td><td class="profile-selector-original profile-selector-original-ok">[ОК] **</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
 <tr><td>discord.com</td><td class="profile-selector-original profile-selector-original-ok">[ОК]</td><td class="profile-selector-preview profile-selector-preview-ok">[ОК]</td></tr>
 
@@ -40,7 +40,9 @@
 
 [AD] - Через "Загрузить доп. документы"
 
-`*` - Прослеживаются ограничения при большом кол-ве картинок. Нужно установить минимальные значения для [Настройки - Параметры запросов - "Интервал запросов в потоке" и "Кол-во потоков"]
+`*` - Сайт имеет ограничения при большом кол-ве запросов по IP. Нужно установить минимальные значения для [Настройки - Параметры запросов - "Интервал запросов в потоке" и "Кол-во потоков"]
+
+`**` - Требуется авторизация
 
 <b>EN</b>
 
@@ -48,5 +50,6 @@
 
 `*` - Site has limitations and you can be temporary blocked for fast requests [Reduse values in - Options - Main options - Requests settings - "Number of threads" and "Requests interval in thread"]
 
+`**` - Authorithation \ Login required
 
 Разработка доп. фильтров под конкретные сайты описана <a href="https://github.com/NC22/KellyCImageDownloader/blob/master/lib/recorder/filters/README.md">здесь</a>
