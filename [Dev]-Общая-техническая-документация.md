@@ -26,7 +26,7 @@
 * \lib\kellyGrabber.js - менеджер загрузок
 * \lib\kellyOptions.js - менеджер настроек
 * \lib\kellyStorageManager.js - менеджер профилей данных
-* \lib\kellyLoc.js - класс с функциями для локализация строк
+* \lib\kellyLoc.js - класс с функциями для локализации строк
 * \lib\kellyThreadWork.js - класс для пакетного формирования запросов
 * \lib\kellyFavItems.js - основное окружение \ форматирование страницы сайта если поддерживается профилем
 
