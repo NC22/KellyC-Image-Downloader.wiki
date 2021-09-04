@@ -25,7 +25,7 @@ FireFox, Opera, Chrome, Edge<br>
 * \lib\kellyDispetcherNetRequest.js - расширение класса KellyEDispetcher для корректной работы через manifes v3 - в работе<br>
 * \lib\recorder\kellyEDRecorder.js - доп. события для класса KellyEDispetcher для взаимодействия с модулем записи
 
-**Скрипты встраиваемые в страницы сайтов \ страница расширения - kmerged.user.js : **<br><br>
+**Скрипты встраиваемые в страницы сайтов \ страница расширения - kmerged.user.js :**<br><br>
 
 * \lib\kellyFastSave.js - класс для добавления кнопки-виджета быстрого скачивания картинок публикации
 * \lib\kellyGrabber.js - менеджер загрузок
