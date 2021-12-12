@@ -1,6 +1,6 @@
 This page informs of our policies regarding the collection, use, and disclosure of personal data when use "KellyC Image Downloader" extension.
 
-<b> 1. How and why the extension collects and uses data</b>
+<b> 1. How and why the extension collects and uses data</b><br>
 <b> 1.1 Method of saving data and general information</b>       
 
 - For store data, the extension uses <i>localStorage</i> (used optional) or <i>Web Storage API</i> ("Browser API") depending on the settings of the extension.
