@@ -5,7 +5,7 @@ Permission justification
 
 * _storage_ - For store multiple image url lists (profiles), by default extension uses storage api. Extension controlls used space and user can see size of any created profile in Settings -> Profiles. 
 
-* _tabs_ - For communicate between host and background process (service worker in manifest v3 verions of extension). For proper work background process should send asked from tab information (local stored information about configuration, options, profile list) to exact tab that asked it. Privacy policy document https://github.com/NC22/KellyCFavorites/wiki/%5BPP%5D-Privacy-Policy
+* _tabs_ - For communicate between host and background process (service worker in manifest v3 verions of extension). For proper work background process should send asked from tab information (local stored information about configuration, options, profile list) to exact tab that asked it. 
 
 * _unlimitedStorage_ - For store multiple image url lists (profiles) (~60000 stored links ~ 28mb), by default extension uses storage api. Extension controlls used space and user can see size of any created bookmarks profile. 
 
