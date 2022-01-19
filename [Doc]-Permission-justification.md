@@ -1,6 +1,6 @@
 Permission justification
 
-* _downloads_ - Batch download of collected images. Privacy policy document https://github.com/NC22/KellyCFavorites/wiki/%5BPP%5D-Privacy-Policy
+* _downloads_ - Batch download of collected images. <a href="https://github.com/NC22/KellyCFavorites/wiki/%5BPP%5D-Privacy-Policy">Privacy policy</a> document 
 
 
 * _storage_ - For store multiple image url lists (profiles), by default extension uses storage api. Extension controlls used space and user can see size of any created profile in Settings -> Profiles. 
