@@ -11,4 +11,6 @@ Permission justification
 
 * _webRequest_, _webRequestBlocking_ - For proper display images on extension download page \ for make proper requests to image download. This permission is necessary to add listeners (currently onBeforeSendHeaders \ onHeadersReceived is used) and filter media \ images requests created by "content script" during batch download images and add extra headers in blocking mode (permission webRequestBlocking also used) if needed (for some hosts its important to keep "Referer" header and add 'Access-Control-Allow-Origin' header if this required by CORS policy)
 
+* _declarativeNetRequest_ - For proper display images on extension download page \ for make proper requests to image download. This permission is necessary, to replace webRequest \ webRequestBlocking permissions that not supported in manifest v3.
+
 All requests filtered by limited list of hosts + tabId + type to work only with requests created by extension through XmlHttpRequest or Fetch
