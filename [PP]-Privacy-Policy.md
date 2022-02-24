@@ -1,4 +1,4 @@
-This page informs of our policies regarding the collection, use, and disclosure of personal data when use "KellyC Image Downloader" (or "KellyC JoyReactor" - separate release of "KellyC Image Downloader" with beta features) extensions.
+This page informs of our policies regarding the collection, use, and disclosure of personal data when use "KellyC Image Downloader" (or "KellyC JoyReactor" - separate release of "KellyC Image Downloader" with support of JoyReactor CMS engine sites) extensions.
 
 <b> 1. How and why the extension collects and uses data</b><br>
 <b> 1.1 Method of saving data and general information</b>       
