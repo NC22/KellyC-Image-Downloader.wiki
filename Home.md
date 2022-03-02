@@ -4,3 +4,9 @@
 
 ### <a href="https://kellydownloader.com/en/links/dev/">Add custom JavaScript filters for sites</a>
 
+### <a href="https://kellydownloader.com/ru/joyreactor/">JoyReactor version</a>
+
+### <a href="https://disk.yandex.ru/d/E8TGuQoWOHW2yg">Download JoyReactor tag example</a>
+
+
+
