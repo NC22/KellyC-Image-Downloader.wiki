@@ -1,4 +1,4 @@
-You can build actual version of extension or download some of the old pre builded releases
+You can build actual version of extension or download some of the old pre builded releases.
 Currently both versions - manifest v2 & v3 bit tested and working. v3 is more actual now because v2 will be shutdown by Chrome in 2023
 
 ## Build from source code
