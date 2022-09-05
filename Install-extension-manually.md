@@ -1,4 +1,4 @@
-1. Download repository<br>
+1. [Download KellyC Image Downloader](https://github.com/NC22/KellyC-Image-Downloader/archive/refs/heads/master.zip) source code<br>
 2. Go to **extension** folder and rename one of manifest files v2-v3 (v3 is more actuall version for Chrome) to **manifest.json**<br>
 3. Exclude additional libs strings ([list of strings](https://github.com/NC22/KellyC-Image-Downloader/tree/master/_build)) from **manifest.json** if not needed or download additional libs from [repository](https://github.com/NC22/KellyC-JoyReactor) and unpack all files to **extension** folder<br>
 4. Install unpacked extension in developer mode<br>
