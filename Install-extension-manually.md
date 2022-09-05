@@ -10,8 +10,8 @@ Optional libs lines that can be removed from manifest.json :
 "lib/profiles/joyreactor.unlock.d.js",
 "env/init/joyreactorFront.js", 
 
-4.1 Go to **chrome://extensions**
-4.2 Enable **Developer Mode** by clicking the toggle switch next to Developer mode.
-4.3 Click the Load unpacked button and select the **extension** folder
+4.1 Go to **chrome://extensions**<br>
+4.2 Enable **Developer Mode** by clicking the toggle switch<br>
+4.3 Click the **Load unpacked button** and select the **extension** folder<br>
 
 ![](https://wd.imgix.net/image/BhuKGJaIeLNPW9ehns59NfwqKxF2/vOu7iPbaapkALed96rzN.png?auto=format&w=741)
