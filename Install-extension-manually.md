@@ -10,13 +10,12 @@ Optional libs lines that can be removed from manifest.json :
 "lib/profiles/joyreactor.unlock.d.js",
 "env/init/joyreactorFront.js", 
 
-4. Gaid from chrome (https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked) Go to chrome://extensions
+4. <a href="https://developer.chrome.com/docs/extensions/mv3/getstarted/#unpacked">Gaid from Chrome</a>
 
-Alternatively, open this page by clicking on the Extensions menu button and selecting Manage Extensions at the bottom of the menu.
-Alternatively, open this page by clicking on the Chrome menu, hovering over More Tools then selecting Extensions
-
-Enable Developer Mode by clicking the toggle switch next to Developer mode.
-
-Click the Load unpacked button and select the extension directory.
+- Go to chrome://extensions
+- Alternatively, open this page by clicking on the Extensions menu button and selecting Manage Extensions at the bottom of the menu.
+- Alternatively, open this page by clicking on the Chrome menu, hovering over More Tools then selecting Extensions
+- Enable Developer Mode by clicking the toggle switch next to Developer mode.
+- Click the Load unpacked button and select the extension directory.
 
 ![](https://wd.imgix.net/image/BhuKGJaIeLNPW9ehns59NfwqKxF2/vOu7iPbaapkALed96rzN.png?auto=format&w=741)
