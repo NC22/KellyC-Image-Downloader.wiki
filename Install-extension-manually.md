@@ -11,7 +11,7 @@ Currently both versions - manifest v2 & v3 bit tested and working. v3 is more ac
 ## Download version from archive
 
 1. <a href="https://disk.yandex.com/d/OlUjIznH1qRwhw">Download from archive</a> any of zip files 
-2. unpack to folder
+2. Unpack archive to folder
 
 ## Install
 
