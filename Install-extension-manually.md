@@ -1,6 +1,6 @@
 You can build actual version of extension or download some of the old pre builded releases
 
-## Build actual version of extension from source code
+## Build from source code
  
 1. [Download KellyC Image Downloader](https://github.com/NC22/KellyC-Image-Downloader/archive/refs/heads/master.zip) source code<br>
 2. Unpack archive & Go to **extension** folder and rename manifest.v2 or v3 file to **manifest.json**<br>
