@@ -9,9 +9,7 @@ You can build actual version of extension or download some of the old pre builde
 
 Currently both - manifest v2 & v3 supported. v3 used for Chrome \ Kiwi, and currently untested on other browsers.
 
-## Download version from archive
-
-<a href="https://disk.yandex.com/d/OlUjIznH1qRwhw">Archive</a>
+## <a href="https://disk.yandex.com/d/OlUjIznH1qRwhw">Download version from archive</a>
 
 ## Install
 
