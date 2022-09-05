@@ -16,5 +16,5 @@ Currently both - manifest v2 & v3 supported. v3 used for Chrome \ Kiwi, and curr
 4. Install unpacked extension in developer mode for <b>Chrome</b> (any Chromium based - Opera, Edge, KiWi etc. is similar)<br>
 4.1 Go to **chrome://extensions**<br>
 4.2 Enable **Developer Mode** by clicking the toggle switch<br>
-4.3 Click the **Load unpacked button** and select the **extension** folder<br>
+4.3 Click the **Load unpacked button** and select folder with **manifest.json** file<br>
 
