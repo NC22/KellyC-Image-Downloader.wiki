@@ -15,8 +15,8 @@ Currently both versions - manifest v2 & v3 bit tested and working. v3 is more ac
 
 ## Install
 
-4. Install unpacked extension in developer mode for <b>Chrome</b> (any Chromium based - Opera, Edge, KiWi etc. is similar)<br>
-4.1 Go to **chrome://extensions**<br>
-4.2 Enable **Developer Mode** by clicking the toggle switch<br>
-4.3 Click the **Load unpacked** button and select **extension** folder (folder with **manifest.json** file)<br>
+1. Install unpacked extension in developer mode for <b>Chrome</b> (any Chromium based - Opera, Edge, KiWi etc. is similar)<br>11
+1.1 Go to **chrome://extensions**<br>
+1.2 Enable **Developer Mode** by clicking the toggle switch<br>
+1.3 Click the **Load unpacked** button and select **extension** folder (folder with **manifest.json** file)<br>
 
