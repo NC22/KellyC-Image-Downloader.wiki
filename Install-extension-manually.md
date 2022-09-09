@@ -10,8 +10,8 @@ Currently both versions - manifest v2 & v3 bit tested and working. v3 is more ac
 
 ## Pre-builded versions of extension
 
-1. <a href="https://disk.yandex.com/d/OlUjIznH1qRwhw">Download from archive</a> or from <a href="https://github.com/NC22/KellyC-Image-Downloader/releases/">releases</a> zip file with extension build
-2. Unpack archive to folder
+1. Download extension zip-file <a href="https://disk.yandex.com/d/OlUjIznH1qRwhw">from archive</a> or <a href="https://github.com/NC22/KellyC-Image-Downloader/releases/">from releases</a>
+2. Unpack archive to any folder
 
 ## Install
 
