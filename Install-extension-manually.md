@@ -6,7 +6,7 @@ Currently both versions - manifest v2 & v3 bit tested and working. v3 is more ac
 1. [Download](https://github.com/NC22/KellyC-Image-Downloader/archive/refs/heads/master.zip) extension source code<br>
 2. Unpack archive & Go to **extension** folder, rename manifest.v2 or v3 file to **manifest.json**<br>
 2.1 For v3 go to **_build** folder and execute merge.bg.v3.bat or merge listed in bat file files manualy to background.js file
-3. Exclude additional libs (extended support for joyreactor site) strings ([list of strings](https://github.com/NC22/KellyC-Image-Downloader/tree/master/_build)) from **manifest.json** if not needed or [download additional libs](https://github.com/NC22/KellyC-Image-Downloader/archive/refs/heads/master.zip) and unpack to same folder<br>
+3. Exclude additional libs (extended support for joyreactor site) strings ([list of strings](https://github.com/NC22/KellyC-Image-Downloader/tree/master/_build)) from **manifest.json** if not needed or [download additional libs](https://github.com/NC22/KellyC-JoyReactor/archive/refs/heads/master.zip) and unpack to same folder<br>
 
 ## Pre-builded versions of extension
 
